@@ -4,8 +4,16 @@ def add(a, b):
     return a + b
 
 
+def subtract(a, b):
+    """Return the result of subtracting b from a."""
+    # The - operator subtracts the value on the right from the value on the left.
+    return a - b
+
+
 # This block only runs when you execute this file directly.
 # It does not run when the file is imported by the test file.
 if __name__ == "__main__":
-    result = add(2, 3)
-    print(f"2 + 3 = {result}")
+    add_result = add(2, 3)
+    subtract_result = subtract(5, 2)
+    print(f"2 + 3 = {add_result}")
+    print(f"5 - 2 = {subtract_result}")
